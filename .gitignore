@@ -1,0 +1,15 @@
+#python virtual environments
+.venv/
+venv/
+
+#python cache files
+__pycache__/
+*.py[cod]
+
+#jupyter checkpoints
+.ipynb_checkpoints/
+
+#env variables and secrets
+.env
+.env.*
+!.env.example
