@@ -13,3 +13,6 @@ __pycache__/
 .env
 .env.*
 !.env.example
+
+#docs
+/01-numpy/NumPy_AI_ML_Learning_Guide.pdf
